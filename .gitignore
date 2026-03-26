@@ -11,3 +11,25 @@ wheels/
 
 *.png
 *.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+*.ico
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.DS_Store
